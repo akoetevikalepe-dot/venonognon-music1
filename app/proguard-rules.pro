@@ -1,0 +1,3 @@
+-keep class com.dualwave.player.data.db.** { *; }
+-keep class * extends androidx.room.RoomDatabase
+-dontwarn androidx.media3.**
